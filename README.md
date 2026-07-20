@@ -24,6 +24,8 @@ pip install -r requirements.txt
 
 Train the model:
 
+<img width="1143" height="947" alt="image" src="https://github.com/user-attachments/assets/32983ad7-7633-4f01-a442-8d0186aa156f" />
+
 python train_model.py
 
 Run the application:
